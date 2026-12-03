@@ -1,0 +1,6 @@
+{
+  "name": "Distributed Task Queue & Real-Time Job Monitor",
+  "description": "An asynchronous task processing engine and real-time monitoring dashboard featuring worker pool management, queue orchestration, exponential backoff retries, and live telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
