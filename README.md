@@ -83,6 +83,10 @@ npm run build
 npm start
 ```
 
+### Deploying to Vercel
+
+This repository includes [vercel.json](vercel.json) configured to build the Vite frontend (`vite build` -> `dist/`). When deployed without a Node/Express backend, the dashboard automatically falls back to running the `DistributedQueueEngine` simulation locally in the browser so all queues, workers, logs, and chaos controls work out of the box.
+
 ### Type Checking
 
 ```bash

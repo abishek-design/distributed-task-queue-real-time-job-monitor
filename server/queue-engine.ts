@@ -12,7 +12,7 @@ import {
   WorkerState,
 } from './task-types.js';
 
-class DistributedQueueEngine {
+export class DistributedQueueEngine {
   private queues: Record<QueuePriority, Task[]> = {
     critical: [],
     high: [],
@@ -82,9 +82,9 @@ class DistributedQueueEngine {
   private processedInLastSecond = 0;
 
   // Background loops
-  private schedulerInterval: NodeJS.Timeout | null = null;
-  private metricsInterval: NodeJS.Timeout | null = null;
-  private heartbeatInterval: NodeJS.Timeout | null = null;
+  private schedulerInterval: ReturnType<typeof setInterval> | null = null;
+  private metricsInterval: ReturnType<typeof setInterval> | null = null;
+  private heartbeatInterval: ReturnType<typeof setInterval> | null = null;
 
   // Active execution promises
   private activeExecutions: Map<string, { cancel: () => void }> = new Map();
